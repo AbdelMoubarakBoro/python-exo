@@ -1,0 +1,47 @@
+"""try:
+    a = str(input("Entrez un nombre : "))
+    b = str(input("Entrez un autre nombre : "))
+
+    resultat = a + b
+
+    print("Résultat :", resultat)
+
+except:
+    print("Une erreur est survenue.")
+"""
+
+#gérer en fonction de l'erreur
+"""try:
+    a = int(input("Premier nombre : "))
+    b = int(input("Deuxième nombre : "))
+
+    resultat = a / b
+
+except ValueError:
+    print("Valeur incorrecte.")
+
+except ZeroDivisionError:
+    print("Division par zéro impossible.")
+
+else:
+    print("Résultat :", resultat) 
+"""
+
+#exception avec raise
+try:
+    a = int(input("Premier nombre : "))
+    b = int(input("Deuxième nombre : "))
+
+    if b == 0:
+        raise ZeroDivisionError("Division par zéro impossible.")
+
+    resultat = a / b
+
+except ValueError:
+    print("Valeur incorrecte.")
+
+except ZeroDivisionError as e:
+    print(e)
+
+else:
+    print("Résultat :", resultat) 
