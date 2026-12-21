@@ -26,8 +26,15 @@ except ZeroDivisionError:
 else:
     print("Résultat :", resultat) 
 """
+#exception avec raise exemple simple
+"""age = 15
 
-#exception avec raise
+if age < 18:
+    raise ValueError("Vous devez avoir au moins 18 ans.")
+
+print("Accès autorisé.")"""
+
+#exception avec raise pour le message d'erreur traceback ne s'affiche pas
 try:
     a = int(input("Premier nombre : "))
     b = int(input("Deuxième nombre : "))
