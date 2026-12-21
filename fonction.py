@@ -19,3 +19,9 @@ def saluer(nom="inconnu"):
     print("bonjour",nom)
 saluer()    
 saluer("moussa")
+
+#arguments nommés: on peut passer les arguments dans n'importe quel ordre
+def saluer(nom,prenom):
+    print("bonjour",nom,prenom)
+
+saluer(prenom="moussa",nom="sow")
