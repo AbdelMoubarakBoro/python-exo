@@ -35,7 +35,7 @@ if age < 18:
 print("Accès autorisé.")"""
 
 #exception avec raise pour le message d'erreur traceback ne s'affiche pas
-try:
+"""try:
     a = int(input("Premier nombre : "))
     b = int(input("Deuxième nombre : "))
 
@@ -52,3 +52,33 @@ except ZeroDivisionError as e:
 
 else:
     print("Résultat :", resultat) 
+"""
+
+#exemple de système de connexion avec raise
+def connexion(nom, mot_de_passe):
+
+    utilisateur = "admin"
+    mot_de_passe_correct = "12345"
+
+    if  nom == "" and mot_de_passe == "":
+        raise ValueError("vos identifiants sont obligatoires.")
+
+    elif nom == "":
+        raise ValueError("Le nom est obligatoire.")
+
+    elif mot_de_passe == "":
+        raise ValueError("Le mot de passe est obligatoire.")
+
+
+    elif nom == utilisateur and mot_de_passe == mot_de_passe_correct:
+        return "Connexion réussie"
+
+    return "Identifiants incorrects"
+
+
+try:
+    resultat = connexion("df", "12345")
+    print(resultat)
+
+except ValueError as erreur:
+    print("Erreur :", erreur)
