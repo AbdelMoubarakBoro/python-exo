@@ -1,0 +1,76 @@
+"""class Employee:
+    def __init__(self,nom,poste,salaire):
+        self.nom=nom
+        self.poste=poste
+        self.salaire=salaire
+    
+    def affiche_info(self):
+        print("Nom:",self.nom)
+        print("Poste:",self.poste)
+        print("Salaire:",self.salaire)
+
+    def augmenter_salaire(self,montant):
+        self.salaire += montant
+
+    def affiche_nouveau_salaire(self):
+        print("le nouveau salaire:",self.salaire)
+    
+employee1=Employee("Moussa","Développeur",150000)
+employee1.affiche_info()
+employee1.augmenter_salaire(25000)
+employee1.affiche_nouveau_salaire()"""
+
+#encapsulation consiste à protéger les données d'une classe en les rendant privées et en fournissant des méthodes pour y accéder et les modifier. Cela permet de contrôler l'accès aux attributs et de garantir l'intégrité des données.
+#en python on utise (_) pour proteger les données d'une classe et ses sous classes. et (__) pour proteger les données l'acces direct de l'attribut
+# on utilise les méthodes getter et setter pour accéder et modifier les attributs privés d'une classe. Les getters permettent de récupérer la valeur d'un attribut privé, tandis que les setters permettent de modifier cette valeur de manière contrôlée.
+"""class Employee:
+    def __init__(self,nom,salaire):
+        self.nom=nom
+        self.__salaire=salaire
+    
+    def get_salaire(self):
+        return self.__salaire
+
+    def set_salaire(self,nouveau_salaire):
+        if nouveau_salaire > 0:
+            self.__salaire = nouveau_salaire
+        else:
+            print("Le salaire doit être supérieur à zéro.")
+
+employee1=Employee("Moussa",150000)
+print("Nom:",employee1.nom)
+print("Salaire:",employee1.get_salaire())
+employee1.set_salaire(200000)
+print("Nouveau salaire:",employee1.get_salaire())"""
+
+#compte bancaire
+"""class CompteBancaire:
+    def __init__(self,titulaire ,solde):
+        self.titulaire=titulaire
+        self.__solde=solde
+    
+    def solde(self):
+        return self.__solde
+
+    def deposer(self,montant):
+        if montant > 0:
+            self.__solde += montant
+            print(f"Vous avez déposé {montant}. Nouveau solde: {self.__solde}")
+        else:
+            print("Le montant du dépôt doit être supérieur à zéro.")
+    
+    def retirer(self,montant):
+        if montant > 0 and montant <= self.__solde:
+            self.__solde -= montant
+            print(f"Vous avez retiré {montant}. Nouveau solde: {self.__solde}")
+        else:
+            print("Le montant du retrait est invalide ou dépasse le solde disponible.")
+
+titulaire1=CompteBancaire("Moussa",1000)
+print("Titulaire:",titulaire1.titulaire)
+print("Solde initial:",titulaire1.solde())
+titulaire1.deposer(500)
+titulaire1.retirer(300) 
+print("solde:",titulaire1.solde())"""
+
+#Heritage est un mécanisme qui permet à une classe (classe dérivée ou sous-classe) d'hériter des attributs et des méthodes d'une autre classe (classe de base ou super-classe). Cela favorise la réutilisation du code et la création de hiérarchies de classes.
