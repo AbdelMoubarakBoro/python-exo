@@ -74,3 +74,27 @@ titulaire1.retirer(300)
 print("solde:",titulaire1.solde())"""
 
 #Heritage est un mécanisme qui permet à une classe (classe dérivée ou sous-classe) d'hériter des attributs et des méthodes d'une autre classe (classe de base ou super-classe). Cela favorise la réutilisation du code et la création de hiérarchies de classes.
+class Employee:
+    def __init__(self,nom,age,ancienete,salaire):
+        self.nom=nom
+        self.age=age
+        self.ancienete=ancienete
+        self.salaire=salaire
+
+    def affiche_info(self):
+        print("Nom:",self.nom)
+        print("Age:",self.age)
+        print("Ancieneté:",self.ancienete)
+        print("Salaire:",self.salaire)
+
+class Developer(Employee):
+    def __init__(self,nom,age,ancienete,salaire,langage):
+        super().__init__(nom,age,ancienete,salaire)
+        self.langage=langage
+
+    def affiche_langage(self):
+        print("Langage:",self.langage)
+
+employee1=Developer("Moussa",30,5,150000,"Python")
+employee1.affiche_info()
+employee1.affiche_langage()
