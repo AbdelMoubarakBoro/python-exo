@@ -139,3 +139,50 @@ class CarteBancaire(Paiement):
 paiements=[OrangeMoney(),MoovMoney(),CarteBancaire()]
 for paiement in paiements:
     paiement.effectuer_paiement()"""
+
+#abstraction est un concept de la programmation orientée objet qui consiste à représenter les caractéristiques essentielles d'un objet tout en masquant les détails d'implémentation. Cela permet de se concentrer sur ce qu'un objet fait plutôt que sur la manière dont il le fait.
+"""from abc import ABC,abstractmethod
+class Notification(ABC):
+    def __init__(self,message):
+            self.message=message
+
+    @abstractmethod
+    def envoyer_notification(self,message):
+        pass
+        
+
+class EmailNotification(Notification):
+    def envoyer_notification(self):
+        print(f"Notification par email:{self.message}")
+
+class SMSNotification(Notification):
+    def envoyer_notification(self):
+        print(f"Notification par SMS:{self.message}")
+
+email=EmailNotification("email@exemple.com")
+sms=SMSNotification("1234567890")
+email.envoyer_notification()
+sms.envoyer_notification()
+
+#for notification in [EmailNotification("Bonjour!"),SMSNotification("Salut!")]:
+#    notification.envoyer_notification()"""
+
+"""from abc import ABC, abstractmethod
+
+class Paiement(ABC):
+
+    @abstractmethod
+    def effectuer_paiement(self, montant):
+        pass
+
+
+class OrangeMoney(Paiement):
+
+    def effectuer_paiement(self, montant):
+        print("Paiement de", montant, "FCFA effectué avec Orange Money")
+
+
+class CarteBancaire(Paiement):
+
+    def effectuer_paiement(self, montant):
+        print("Paiement de", montant, "FCFA effectué par carte bancaire")"""
