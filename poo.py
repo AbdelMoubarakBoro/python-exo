@@ -186,3 +186,32 @@ class CarteBancaire(Paiement):
 
     def effectuer_paiement(self, montant):
         print("Paiement de", montant, "FCFA effectué par carte bancaire")"""
+
+
+#methode de class et methode statique
+#methode de classe
+"""class Employe:
+
+    entreprise = "Digikina"
+
+    def __init__(self, nom):
+        self.nom = nom
+
+    @classmethod
+    def afficher_entreprise(cls):
+        print("Entreprise :", cls.entreprise)
+
+
+Employe.afficher_entreprise()"""
+
+#Une méthode statique est une méthode qui appartient à la classe, mais qui n'a pas besoin d'accéder aux attributs de l'objet ou de la classe
+class Calcul:
+
+    @staticmethod
+    def additionner(a, b):
+        return a + b
+
+
+resultat = Calcul.additionner(10, 20)
+
+print(resultat)
