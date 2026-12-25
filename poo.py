@@ -74,7 +74,7 @@ titulaire1.retirer(300)
 print("solde:",titulaire1.solde())"""
 
 #Heritage est un mécanisme qui permet à une classe (classe dérivée ou sous-classe) d'hériter des attributs et des méthodes d'une autre classe (classe de base ou super-classe). Cela favorise la réutilisation du code et la création de hiérarchies de classes.
-class Employee:
+"""class Employee:
     def __init__(self,nom,age,ancienete,salaire):
         self.nom=nom
         self.age=age
@@ -97,4 +97,45 @@ class Developer(Employee):
 
 employee1=Developer("Moussa",30,5,150000,"Python")
 employee1.affiche_info()
-employee1.affiche_langage()
+employee1.affiche_langage()"""
+
+#réécriture de méthode (method overriding) est un mécanisme qui permet à une sous-classe de fournir une implémentation spécifique d'une méthode qui est déjà définie dans sa super-classe. Cela permet à la sous-classe de modifier le comportement hérité de la super-classe.
+"""class Utilisateur:
+    def __init__(self,nom):
+        self.nom=nom
+
+    def affiche_role(self):
+        print("Je suis un utilisateur.")
+    
+class Eleve(Utilisateur):
+    def affiche_role(self):
+        print("Je suis un élève.")
+        super().affiche_role()
+
+utilisateur=Utilisateur("Moussa")
+utilisateur.affiche_role()
+eleve=Eleve("Ali")
+eleve.affiche_role()"""
+
+#polymorphisme est un concept de la programmation orientée objet qui permet à des objets de différentes classes d'être traités de manière uniforme, en utilisant une interface commune. Cela permet d'utiliser des méthodes avec le même nom mais des comportements différents selon la classe de l'objet.
+#gestion de paiments
+
+"""class Paiement:
+    def effectuer_paiement(self):
+        print("Paiement en cours")
+
+class OrangeMoney(Paiement):
+    def effectuer_paiement(self):
+        print("Paiement effectué avec OrangeMoney")
+
+class MoovMoney:
+    def effectuer_paiement(self):
+        print("Paiement effectué avec Moov Money")
+
+class CarteBancaire(Paiement):
+    def effectuer_paiement(self):
+        print("Paiement effectué avec CarteBancaire")
+
+paiements=[OrangeMoney(),MoovMoney(),CarteBancaire()]
+for paiement in paiements:
+    paiement.effectuer_paiement()"""
