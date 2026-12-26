@@ -205,7 +205,7 @@ class CarteBancaire(Paiement):
 Employe.afficher_entreprise()"""
 
 #Une méthode statique est une méthode qui appartient à la classe, mais qui n'a pas besoin d'accéder aux attributs de l'objet ou de la classe
-class Calcul:
+"""class Calcul:
 
     @staticmethod
     def additionner(a, b):
@@ -214,4 +214,41 @@ class Calcul:
 
 resultat = Calcul.additionner(10, 20)
 
-print(resultat)
+print(resultat)"""
+
+#la composition:un objet utilise un autre objet comme composant
+#je cré deux classes et l'une des classes stock l'autre dans un de ses attributs
+"""class Moteur:
+    def demarrer(self):
+        print("Le moteur démarre.")
+
+
+class voiture:
+    def __init__(self,marque):
+        self.marque=marque
+        self.moteur = Moteur()
+
+    def demarrer_voiture(self):
+        print(f"La voiture {self.marque} démarre.")
+        self.moteur.demarrer()
+
+voiture1=voiture("Toyota")
+voiture1.demarrer_voiture()"""
+
+#exemple de composition avec arguments
+class Adresse:
+    def __init__(self, ville, quartier):
+        self.ville = ville
+        self.quartier = quartier
+
+
+class Eleve:
+    def __init__(self, nom, ville, quartier):
+        self.nom = nom
+        self.adresse = Adresse(ville, quartier)
+
+
+eleve1 = Eleve("Moussa", "Ouagadougou", "Dassasgho")
+
+print(eleve1.adresse.ville)
+print(eleve1.adresse.quartier)
