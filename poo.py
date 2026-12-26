@@ -236,7 +236,7 @@ voiture1=voiture("Toyota")
 voiture1.demarrer_voiture()"""
 
 #exemple de composition avec arguments
-class Adresse:
+"""class Adresse:
     def __init__(self, ville, quartier):
         self.ville = ville
         self.quartier = quartier
@@ -251,4 +251,48 @@ class Eleve:
 eleve1 = Eleve("Moussa", "Ouagadougou", "Dassasgho")
 
 print(eleve1.adresse.ville)
-print(eleve1.adresse.quartier)
+print(eleve1.adresse.quartier)"""
+
+#agregation utilise des objets indépendamment d'elle, ou regroupe des objets qui peuvent exister indépendamment de la classe qui les contient. 
+"""class Enseignant:
+    def __init__(self,nom):
+        self.nom=nom
+    
+    def afficher(self):
+        print("Enseignant:",self.nom)
+
+class Ecole:
+    def __init__(self,nom,enseignants):
+        self.nom=nom
+        self.enseignants=enseignants
+    def afficher_enseignants(self):
+        print("Ecole:",self.nom)
+        for enseignant in self.enseignants:
+            enseignant.afficher()
+
+
+enseignant1=Enseignant("Moussa")
+enseignant2=Enseignant("Ali")
+liste_enseignants=[enseignant1,enseignant2]
+ecole=Ecole("Lycée",liste_enseignants)
+ecole.afficher_enseignants()"""
+
+#Héritage multiple
+class A:
+    def afficher(self):
+        print("Classe A")
+
+
+class B:
+    def afficher(self):
+        print("Classe B")
+
+
+class C(A, B):
+    pass
+
+
+objet = C()
+
+objet.afficher()  # Classe A
+B.afficher(objet) # Classe B
