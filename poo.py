@@ -388,5 +388,3 @@ print(eleve.moyenne)
 eleve.moyenne=17
 print(eleve.moyenne)
 
-
-
