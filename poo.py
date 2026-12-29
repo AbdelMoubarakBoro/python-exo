@@ -313,7 +313,7 @@ employe1 = Employe("Moussa", 150000)
 print(employe1.salaire)"""
 
 #modification d'une propriété avec un setter
-class Employe:
+"""class Employe:
 
     def __init__(self, nom, salaire):
         self.nom = nom
@@ -330,4 +330,7 @@ class Employe:
         if nouveau_salaire > 0:
             self.__salaire = nouveau_salaire
         else:
-            print("Le salaire doit être supérieur à zéro.")
+            print("Le salaire doit être supérieur à zéro.")"""
+
+
+#exo gestion scolaire
