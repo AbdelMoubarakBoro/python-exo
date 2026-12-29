@@ -319,10 +319,12 @@ class Employe:
         self.nom = nom
         self.__salaire = salaire
 
+    # Getter : lire le salair
     @property
     def salaire(self):
         return self.__salaire
 
+      # Setter : modifier le salaire
     @salaire.setter
     def salaire(self, nouveau_salaire):
         if nouveau_salaire > 0:
