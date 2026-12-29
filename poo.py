@@ -278,7 +278,7 @@ ecole=Ecole("Lycée",liste_enseignants)
 ecole.afficher_enseignants()"""
 
 #Héritage multiple
-class A:
+"""class A:
     def afficher(self):
         print("Classe A")
 
@@ -295,7 +295,37 @@ class C(A, B):
 objet = C()
 
 objet.afficher()  # Classe A
-B.afficher(objet) # Classe B
+B.afficher(objet) # Classe B"""
 
 #les propriétés permettent d'acceder à une methode comme si c'était un attribut(sans parenthèses)
+"""class Employe:
 
+    def __init__(self, nom, salaire):
+        self.nom = nom
+        self.__salaire = salaire
+
+    @property
+    def salaire(self):
+        return self.__salaire
+
+employe1 = Employe("Moussa", 150000)
+
+print(employe1.salaire)"""
+
+#modification d'une propriété avec un setter
+class Employe:
+
+    def __init__(self, nom, salaire):
+        self.nom = nom
+        self.__salaire = salaire
+
+    @property
+    def salaire(self):
+        return self.__salaire
+
+    @salaire.setter
+    def salaire(self, nouveau_salaire):
+        if nouveau_salaire > 0:
+            self.__salaire = nouveau_salaire
+        else:
+            print("Le salaire doit être supérieur à zéro.")
