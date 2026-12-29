@@ -358,8 +358,8 @@ class Eleve(Personne):
 
     @moyenne.setter
     def moyenne(self,nouvelle_moyenne):
-        if (nouvelle_moyenne <0 and nouvelle_moyenne >20):
-            raise("error")
+        if (nouvelle_moyenne <0 or nouvelle_moyenne >20):
+            raise ValueError("la moyenne doit etre supérieur à 0 et inférieur ou égal à 20")
         else:
             self.__moyenne=nouvelle_moyenne
 
