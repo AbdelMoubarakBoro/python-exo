@@ -350,7 +350,7 @@ class Eleve(Personne):
         super().__init__(nom,prenom,age)
         self.matricule=matricule
         self.classe=classe
-        self.__moyenne=moyenne
+        self.moyenne=moyenne
 
     @property
     def moyenne(self):
@@ -381,7 +381,7 @@ class Enseignant(Personne):
 
 
 enseignant=Enseignant("TRAORE","Mamadou",32,"Mathématique",150000)
-eleve=Eleve("TRAORE","Moussa",16,"EL001","3",15)
+eleve=Eleve("TRAORE","Moussa",16,"EL001","3",25)
 enseignant.affiche_infos()
 eleve.affiche_infos()
 print(eleve.moyenne)
