@@ -296,3 +296,6 @@ objet = C()
 
 objet.afficher()  # Classe A
 B.afficher(objet) # Classe B
+
+#les propriétés permettent d'acceder à une methode comme si c'était un attribut(sans parenthèses)
+
