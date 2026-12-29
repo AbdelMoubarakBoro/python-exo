@@ -334,3 +334,59 @@ print(employe1.salaire)"""
 
 
 #exo gestion scolaire
+class Personne:
+    def __init__(self,nom,prenom,age):
+        self.nom=nom
+        self.prenom=prenom
+        self.age=age
+    
+    def affiche_infos(self):
+        print("Nom:",self.nom)
+        print("Prénom:",self.prenom)
+        print("Age:",self.age)
+
+class Eleve(Personne):
+    def __init__(self,nom,prenom,age,matricule,classe,moyenne):
+        super().__init__(nom,prenom,age)
+        self.matricule=matricule
+        self.classe=classe
+        self.__moyenne=moyenne
+
+    @property
+    def moyenne(self):
+        return self.__moyenne
+
+    @moyenne.setter
+    def moyenne(self,nouvelle_moyenne):
+        if (nouvelle_moyenne <0 and nouvelle_moyenne >20):
+            raise("error")
+        else:
+            self.__moyenne=nouvelle_moyenne
+
+    def affiche_infos(self):
+        super().affiche_infos()
+        print("Matricule:",self.matricule)
+        print("classe:",self.classe)
+
+class Enseignant(Personne):
+    def __init__(self,nom,prenom,age,specialite,salaire):
+        super().__init__(nom,prenom,age)
+        self.specialite=specialite
+        self.salaire=salaire
+
+    def affiche_infos(self):
+        super().affiche_infos()
+        print("Spécialité:",self.specialite)
+        print("Salaire:",self.salaire)
+
+
+enseignant=Enseignant("TRAORE","Mamadou",32,"Mathématique",150000)
+eleve=Eleve("TRAORE","Moussa",16,"EL001","3",15)
+enseignant.affiche_infos()
+eleve.affiche_infos()
+print(eleve.moyenne)
+eleve.moyenne=17
+print(eleve.moyenne)
+
+
+
